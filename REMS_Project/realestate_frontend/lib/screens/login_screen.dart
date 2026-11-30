@@ -13,9 +13,9 @@ class LoginScreen extends StatefulWidget {
 
 class _LoginScreenState extends State<LoginScreen> {
   final _baseUrlController = TextEditingController(text: remsSession.baseUrl);
-  final _tenantController = TextEditingController(text: 'acme_agency');
-  final _emailController = TextEditingController(text: 'john@acme.com');
-  final _passwordController = TextEditingController(text: 'password123');
+  final _tenantController = TextEditingController(text: 'bonan_agency');
+  final _emailController = TextEditingController(text: 'admin@bonanagency.co.ke');
+  final _passwordController = TextEditingController(text: 'BonanAdmin#2026!');
   bool _obscure = true;
   bool _loading = false;
 
