@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import '../screens/accounting_screen.dart';
 import '../screens/analytics_screen.dart';
 import '../screens/contacts_screen.dart';
+import '../screens/cms_marketing_screen.dart';
 import '../screens/dashboard_screen.dart';
 import '../screens/invoices_screen.dart';
 import '../screens/leases_screen.dart';
@@ -32,6 +33,7 @@ class _AppShellState extends State<AppShell> {
     (icon: Icons.account_balance_rounded, label: 'Accounting'),
     (icon: Icons.bar_chart_rounded, label: 'Analytics'),
     (icon: Icons.people_alt_rounded, label: 'Contacts'),
+    (icon: Icons.campaign_rounded, label: 'CMS & Marketing'),
     (icon: Icons.settings_rounded, label: 'Settings'),
   ];
 
@@ -161,6 +163,8 @@ class _AppShellState extends State<AppShell> {
       case 8:
         return const ContactsScreen();
       case 9:
+        return const CmsMarketingScreen();
+      case 10:
         return _SettingsPanel(onLogout: _logout);
       default:
         return const DashboardScreen();
